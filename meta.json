@@ -1,0 +1,281 @@
+{
+ "id": "w355",
+ "repo": "senkinjo",
+ "repository": "https://github.com/boku-kai/senkinjo",
+ "title": "千金帖",
+ "writer": "懐素",
+ "script": "草書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1151234",
+   "title": "複製本 (1939 年)",
+   "year": 1939,
+   "source": "https://dl.ndl.go.jp/pid/1151234",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1151234/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1151234/images/004.jpg",
+     "thumb": "ndl/1151234/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000004",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      381,
+      489,
+      1039,
+      1909
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/005-1.jpg",
+     "thumb": "ndl/1151234/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000005",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1562,
+      504,
+      896,
+      1909
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/005-2.jpg",
+     "thumb": "ndl/1151234/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000005",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      381,
+      472,
+      930,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/006-1.jpg",
+     "thumb": "ndl/1151234/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000006",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1516,
+      478,
+      933,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/006-2.jpg",
+     "thumb": "ndl/1151234/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000006",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      395,
+      467,
+      913,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/007-1.jpg",
+     "thumb": "ndl/1151234/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000007",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1528,
+      484,
+      930,
+      1926
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/007-2.jpg",
+     "thumb": "ndl/1151234/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000007",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      395,
+      464,
+      927,
+      1932
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/008-1.jpg",
+     "thumb": "ndl/1151234/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000008",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1548,
+      484,
+      925,
+      1932
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/008-2.jpg",
+     "thumb": "ndl/1151234/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000008",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      387,
+      464,
+      908,
+      1926
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/009-1.jpg",
+     "thumb": "ndl/1151234/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000009",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1519,
+      489,
+      933,
+      1929
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/009-2.jpg",
+     "thumb": "ndl/1151234/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000009",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      384,
+      467,
+      930,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/010-1.jpg",
+     "thumb": "ndl/1151234/thumbs/010-1.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000010",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1533,
+      489,
+      925,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/010-2.jpg",
+     "thumb": "ndl/1151234/thumbs/010-2.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000010",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      373,
+      464,
+      936,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/011-1.jpg",
+     "thumb": "ndl/1151234/thumbs/011-1.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000011",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1499,
+      467,
+      927,
+      1955
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/011-2.jpg",
+     "thumb": "ndl/1151234/thumbs/011-2.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000011",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      376,
+      464,
+      945,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/012-1.jpg",
+     "thumb": "ndl/1151234/thumbs/012-1.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000012",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1505,
+      469,
+      936,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/012-2.jpg",
+     "thumb": "ndl/1151234/thumbs/012-2.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000012",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      384,
+      469,
+      939,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1151234/images/013.jpg",
+     "thumb": "ndl/1151234/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151234/R0000013",
+     "width": 2845,
+     "height": 2823,
+     "rect": [
+      1450,
+      444,
+      1045,
+      1929
+     ]
+    }
+   ]
+  }
+ ]
+}
